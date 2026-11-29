@@ -42,6 +42,8 @@ public class MobCapturer extends JavaPlugin implements SlimefunAddon {
     @Override
     public void onEnable() {
         setInstance(this);
+        getLogger().info("Ready to catch them all! | Original MobCapturer by TheBusyBiscuit and ybw0014 | Maintained by wickidcow");
+        getLogger().info("Report issues: " + getBugTrackerURL());
 
         Config cfg = new Config(this);
 
