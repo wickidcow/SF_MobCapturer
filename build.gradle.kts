@@ -47,7 +47,7 @@ dependencies {
 }
 
 group = "io.github.wickidcow"
-version = "1.0.7"
+version = "1.0.8"
 description = "MobCapturer for Slimefun Legacy on Minecraft 1.21.11 through 26.3"
 
 java {
